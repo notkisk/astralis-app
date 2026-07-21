@@ -1,5 +1,3 @@
-<img width="2560" height="1440" alt="screenshot-2026-07-21_21-59-01" src="https://github.com/user-attachments/assets/88aa30af-1249-44ff-ba4c-4a6d13d29575" /><img width="2560" height="1440" alt="screenshot-2026-07-21_22-01-45" src="https://github.com/user-attachments/assets/ce32860a-bd36-4a36-845e-81bfc99e1f5d" /><div align="center">
-
 # 🚀 Astralis
 
 ### *We couldn't afford a trip to space... so we built the next best thing.*
