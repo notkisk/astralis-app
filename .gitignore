@@ -1,0 +1,46 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+.env
+.env.*
+!.env.example
+
+# Local task notes and source archives
+astra_task_*.md
+*.zip
+
+# Keep only the optimized, app-referenced 3D and skybox assets in source control.
+src/assets/space 3d models/*.glb
+!src/assets/space 3d models/black_hole_optimized.glb
+!src/assets/space 3d models/cassinihuygens_space_probe.glb
+!src/assets/space 3d models/salyut_7.glb
+!src/assets/space 3d models/voyager_space_satellite__draft.glb
+src/assets/textures/skybox/
+src/assets/textures/skybox (3)/
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+node_modules/
+*.err
+*.out
+.env
+.env.local
+dist/
