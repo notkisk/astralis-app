@@ -1,4 +1,4 @@
-<div align="center">
+<img width="2560" height="1440" alt="screenshot-2026-07-21_21-59-01" src="https://github.com/user-attachments/assets/88aa30af-1249-44ff-ba4c-4a6d13d29575" /><img width="2560" height="1440" alt="screenshot-2026-07-21_22-01-45" src="https://github.com/user-attachments/assets/ce32860a-bd36-4a36-845e-81bfc99e1f5d" /><div align="center">
 
 # 🚀 Astralis
 
@@ -294,21 +294,26 @@ Rather than searching for information, users can ask questions naturally.
 <h2 align="center">Screenshots</h2>
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/8969df1a-6351-49ea-bd87-de2a2f7a0859" width="49%" alt="Solar system overview" />
-  <img src="https://github.com/user-attachments/assets/308e372a-3bf0-46bd-8def-0e6b07377556" width="49%" alt="Planet exploration view" />
+  <img src="https://github.com/user-attachments/assets/0f489ccc-231f-473b-ae7a-68f4efb8204c" width="49%" alt="Solar System overview" />
+  <img src="https://github.com/user-attachments/assets/f063b1c0-837c-4e4f-bd58-afde6f84f99a" width="49%" alt="Interactive planet exploration" />
 </p>
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/7d8c2176-54c6-4ee9-9e1f-861cafc53a48" width="49%" alt="Celestial object details" />
-  <img src="https://github.com/user-attachments/assets/9401b999-c19e-4076-ac0b-9a3e453fc157" width="49%" alt="Star explorer view" />
+  <img src="https://github.com/user-attachments/assets/bc3eec86-6bae-4cd0-b1ee-8c533156037c" width="49%" alt="Planet information panel" />
+  <img src="https://github.com/user-attachments/assets/42503edd-ebcb-4f14-a820-e68d618a573b" width="49%" alt="Orbital navigation view" />
 </p>
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/27d4a78f-c87d-480d-9365-cc99ab70c6a4" width="49%" alt="Observatory interface" />
-  <img src="https://github.com/user-attachments/assets/9b62257a-149b-451a-acdf-be021f359403" width="49%" alt="Cosmic-scale visualization" />
+  <img src="https://github.com/user-attachments/assets/d65281ae-2030-425f-9208-3c46552770b5" width="49%" alt="Celestial object inspection" />
+  <img src="https://github.com/user-attachments/assets/f0a3feda-6a04-4dda-a53a-64105d7db41e" width="49%" alt="Space exploration interface" />
+</p>
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/6c12190a-b82a-4ec6-b3ef-6a4d2b401e0f" width="49%" alt="Astralis in action" />
 </p>
 
 ---
+
 
 # 🤝 Contributing
 
