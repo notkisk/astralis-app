@@ -261,32 +261,6 @@ npm run build
 
 ---
 
----
-
-# 🎯 Vision
-
-Most astronomy applications feel like digital textbooks.
-
-Astra aims to transform learning about space into an immersive interactive experience where graphics, education and AI work together.
-
-Rather than simply reading about planets, users can explore them.
-
-Rather than searching for information, users can ask questions naturally.
-
----
-
-# 🔮 Roadmap
-
-- 🌌 Galaxy Explorer
-- 🛰 Space mission timeline
-- 🌍 Exoplanet systems
-- 🌙 More moons
-- 🧭 Scientifically accurate night sky
-- 🚀 Surface exploration mode
-- 🥽 VR support
-- 👥 Multiplayer classroom mode
-
----
 
 # 📸 Screenshots
 <h2 align="center">Screenshots</h2>
