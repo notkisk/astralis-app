@@ -292,22 +292,23 @@ Rather than searching for information, users can ask questions naturally.
 <h2 align="center">Screenshots</h2>
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/0f489ccc-231f-473b-ae7a-68f4efb8204c" width="49%" alt="Solar System overview" />
-  <img src="https://github.com/user-attachments/assets/f063b1c0-837c-4e4f-bd58-afde6f84f99a" width="49%" alt="Interactive planet exploration" />
+  <img src="https://github.com/user-attachments/assets/c651a2ee-8077-47c8-9376-c1d2db3b327d" width="49%" alt="Screenshot 1" />
+  <img src="https://github.com/user-attachments/assets/574c56b4-c966-4482-97e2-13610fe1c6e0" width="49%" alt="Screenshot 2" />
 </p>
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/bc3eec86-6bae-4cd0-b1ee-8c533156037c" width="49%" alt="Planet information panel" />
-  <img src="https://github.com/user-attachments/assets/42503edd-ebcb-4f14-a820-e68d618a573b" width="49%" alt="Orbital navigation view" />
+  <img src="https://github.com/user-attachments/assets/901c773d-6507-481e-a474-abb4ad260757" width="49%" alt="Screenshot 3" />
+  <img src="https://github.com/user-attachments/assets/5eea9e00-e7ab-41b8-8a2b-bf9cb36d75c4" width="49%" alt="Screenshot 4" />
 </p>
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/d65281ae-2030-425f-9208-3c46552770b5" width="49%" alt="Celestial object inspection" />
-  <img src="https://github.com/user-attachments/assets/f0a3feda-6a04-4dda-a53a-64105d7db41e" width="49%" alt="Space exploration interface" />
+  <img src="https://github.com/user-attachments/assets/eecb9b9d-e9b7-48a0-a456-81ef98a1fbf2" width="49%" alt="Screenshot 5" />
+  <img src="https://github.com/user-attachments/assets/92923143-2f82-4b09-8005-d7963093ea1a" width="49%" alt="Screenshot 6" />
 </p>
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/6c12190a-b82a-4ec6-b3ef-6a4d2b401e0f" width="49%" alt="Astralis in action" />
+  <img src="https://github.com/user-attachments/assets/06a5f9c8-9285-4b4b-8c7c-7e51f5bff9f4" width="49%" alt="Screenshot 7" />
+  <img src="https://github.com/user-attachments/assets/4ceec0a2-42f1-4123-bf17-b0ba5acd1e17" width="49%" alt="Screenshot 8" />
 </p>
 
 ---
